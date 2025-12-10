@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <h2 class="login-title">LOGIN PAGE</h2>
+
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button class="login-btn" onclick="login()">Login</button>
+
+    </div>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value.trim();
+    let pass = document.getElementById("password").value.trim();
+
+    // If they didn't type a name, use "User"
+    if (user === "") {
+        user = "User";
+    }
+
+
+    // Go to home page
+    window.location.href = "home.html";
+}
+</script>
+
+</body>
+</html>

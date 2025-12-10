@@ -1,0 +1,151 @@
+/* ==== LOGIN PAGE ==== */
+.login-body {
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: black;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-title {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.login-btn {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background: #004080;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background: #0066cc;
+}
+
+.login-note {
+    font-size: 10px;
+    color: gray;
+    margin-top: 6px;
+}
+
+/* ==== HOME PAGE ==== */
+.home-body {
+    background: black;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.project-img {
+  width: 95%;          /* fits better inside container */
+  max-width: 280px;    /* controls max size on bigger screens */
+  height: auto;        /* keeps correct proportions */
+  display: block;      /* so margin auto works */
+  margin: 10px auto;   /* add space and center horizontally */
+  border-radius: 10px; /* optional style */
+  object-fit: contain; /* makes sure content stays fully visible */
+}
+
+
+.top-nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #001a33;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    color: #4da6ff;
+}
+
+#logoutBtn {
+    background: #004080;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: #0059b3;
+}
+
+header {
+    text-align: center;
+    margin-top: 70px; 
+    /* Fix hidden title because of fixed nav */
+}
+
+.container {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.section {
+    margin: 20px;
+    padding: 14px;
+    background: #111;
+    border-radius: 8px;
+}
+
+.image-placeholder {
+    width: 100%;
+    max-width: 560px;
+    height: 220px;
+    background: #222;
+    border: 2px solid #4da6ff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+}
+
+.toggle-btn {
+    background: #004080;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+a {
+    color: #4da6ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #80c1ff;
+}
